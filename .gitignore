@@ -1,0 +1,4 @@
+dist/
+*.ini
+*.reg
+__pycache__/
